@@ -2,7 +2,7 @@
 
 An MCP server that lets AI assistants look up, filter, compare and estimate the cost of official LLM API prices, with the source page and verification date on every answer.
 
-It covers 200+ models from Anthropic, OpenAI, Google, xAI, Mistral AI, DeepSeek, Alibaba Cloud (Qwen), Volcengine (Doubao), Zhipu AI (GLM), Moonshot AI (Kimi), MiniMax and StepFun, read from the open [LLM API Prices](https://github.com/LynShen-Team/ai-almanac/tree/main/prices) dataset. It runs locally over stdio, needs no API key and only reads public data.
+It covers about 290 models from 29 makers, including Anthropic, OpenAI, Google, xAI, Mistral AI, DeepSeek, Alibaba Cloud (Qwen), Volcengine (Doubao), Zhipu AI (GLM), Moonshot AI (Kimi), MiniMax, StepFun, Tencent, Baidu, Xiaomi, Cohere, Amazon and Meta, read from the open [LLM API Prices](https://github.com/LynShen-Team/ai-almanac/tree/main/prices) dataset. It runs locally over stdio, needs no API key and only reads public data.
 
 ## Install and configure
 

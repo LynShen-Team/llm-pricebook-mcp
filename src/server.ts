@@ -10,7 +10,7 @@ import { readFileSync } from "node:fs";
 export const SERVER_NAME = "llm-pricebook";
 export const SERVER_VERSION: string = JSON.parse(readFileSync(new URL("../package.json", import.meta.url), "utf8")).version;
 
-const INSTRUCTIONS = `Official API prices of large language models (OpenAI, Anthropic, Google, xAI, Mistral, DeepSeek, Alibaba Qwen, ByteDance Doubao, Zhipu GLM, Moonshot Kimi, MiniMax, StepFun), from the open llm-pricebook dataset.
+const INSTRUCTIONS = `Official API prices of about 290 large language models from 29 makers (OpenAI, Anthropic, Google, xAI, Mistral, DeepSeek, Alibaba Qwen, ByteDance Doubao, Zhipu GLM, Moonshot Kimi, MiniMax, StepFun, Tencent, Baidu, Xiaomi, Cohere, Amazon Nova, Meta and more), from the open LLM API Prices dataset (ai-almanac).
 All prices are per 1M tokens in the provider's own currency unless a conversion is requested; converted values are approximate (≈) and carry the exchange-rate date.
 Every result names the official source page and the date the price was last verified. Use estimate_cost for request costs: it applies long-context bands, cache pricing and the batch/flex/priority tiers.`;
 
