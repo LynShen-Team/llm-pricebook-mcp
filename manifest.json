@@ -1,0 +1,28 @@
+{
+  "manifest_version": "0.3",
+  "name": "llm-pricebook-mcp",
+  "display_name": "LLM Pricebook",
+  "version": "0.1.0",
+  "description": "Official LLM API prices: look up, filter, compare models and estimate token costs.",
+  "long_description": "Look up the official API price of 200+ models from Anthropic, OpenAI, Google, xAI, Mistral AI, DeepSeek, Alibaba Cloud, Volcengine, Zhipu AI, Moonshot AI, MiniMax and StepFun. Filter by capability and price, compare models, and estimate the cost of a workload with long-context bands, cache pricing and batch tiers. Every answer names the official source page and the date it was verified. No API key needed.",
+  "author": { "name": "LynShen-Team", "url": "https://github.com/LynShen-Team" },
+  "repository": { "type": "git", "url": "https://github.com/LynShen-Team/llm-pricebook-mcp" },
+  "homepage": "https://github.com/LynShen-Team/llm-pricebook-mcp",
+  "documentation": "https://github.com/LynShen-Team/llm-pricebook-mcp#readme",
+  "support": "https://github.com/LynShen-Team/llm-pricebook-mcp/issues",
+  "license": "MIT",
+  "keywords": ["llm", "pricing", "api", "cost", "tokens"],
+  "server": {
+    "type": "node",
+    "entry_point": "dist/index.js",
+    "mcp_config": { "command": "node", "args": ["${__dirname}/dist/index.js"] }
+  },
+  "tools": [
+    { "name": "get_model_price", "description": "Official API price of one model, with all tiers, bands, cache prices, source and verification date." },
+    { "name": "find_models", "description": "Search models by capability, price, context window or provider, sorted by price or size." },
+    { "name": "compare_models", "description": "Compare 2-10 models side by side in one currency, optionally with a workload cost." },
+    { "name": "estimate_cost", "description": "Estimate the cost of a workload on one model, including long-context bands, cache and batch prices." },
+    { "name": "list_providers", "description": "Providers, model counts, official pricing pages and exchange rates." }
+  ],
+  "compatibility": { "platforms": ["darwin", "win32", "linux"], "runtimes": { "node": ">=20.0.0" } }
+}

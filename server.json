@@ -1,0 +1,39 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.LynShen-Team/llm-pricebook-mcp",
+  "description": "Official LLM API prices: look up, filter, compare models and estimate token costs.",
+  "repository": {
+    "url": "https://github.com/LynShen-Team/llm-pricebook-mcp",
+    "source": "github",
+    "id": "1477459601"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "llm-pricebook-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "LLM_PRICEBOOK_TTL",
+          "description": "Seconds to reuse downloaded price data (default 3600)",
+          "isRequired": false,
+          "format": "number",
+          "isSecret": false
+        },
+        {
+          "name": "LLM_PRICEBOOK_OFFLINE",
+          "description": "Set to 1 to never use the network and read the bundled snapshot",
+          "isRequired": false,
+          "format": "boolean",
+          "isSecret": false
+        }
+      ]
+    }
+  ],
+  "title": "LLM Pricebook",
+  "websiteUrl": "https://github.com/LynShen-Team/llm-pricebook-mcp#readme"
+}
