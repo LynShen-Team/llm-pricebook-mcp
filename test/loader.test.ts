@@ -25,7 +25,7 @@ describe("PricebookLoader", () => {
   it("fetches live data and reuses it within the TTL", async () => {
     let now = 1_000_000;
     const f = fakeFetch([live()]);
-    const loader = new PricebookLoader({ fetchImpl: f.impl, cacheDir: tmp(), snapshotPath: FIXTURE_PATH, now: () => now, ttlMs: HOUR });
+    const loader = new PricebookLoader({ fetchImpl: f.impl, cacheDir: null, snapshotPath: FIXTURE_PATH, now: () => now, ttlMs: HOUR });
     const a = await loader.get();
     expect(a.meta.origin).toBe("live");
     expect(a.meta.generated_at).toBe("2030-01-01T00:00:00Z");
