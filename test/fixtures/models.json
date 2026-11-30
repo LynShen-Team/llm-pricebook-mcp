@@ -1,0 +1,1201 @@
+{
+ "schema": "https://lynshen-team.github.io/llm-pricebook/v1/models.schema.json",
+ "version": 1,
+ "generated_at": "2026-11-29T19:30:37Z",
+ "unit": "per 1M tokens",
+ "license": "CC-BY-4.0",
+ "homepage": "https://lynshen-team.github.io/llm-pricebook/",
+ "repository": "https://github.com/LynShen-Team/llm-pricebook",
+ "fx": {
+  "date": "2026-11-27",
+  "source": "European Central Bank euro foreign exchange reference rates",
+  "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+  "per_usd": {
+   "USD": 1,
+   "CNY": 6.654376,
+   "EUR": 0.912659
+  }
+ },
+ "providers": [
+  {
+   "id": "anthropic",
+   "name": "Anthropic",
+   "name_zh": "Anthropic",
+   "region": "intl",
+   "website": "https://www.anthropic.com",
+   "pricing_pages": [
+    "https://platform.claude.com/docs/en/about-claude/pricing",
+    "https://claude.com/pricing",
+    "https://platform.claude.com/docs/en/about-claude/models/overview"
+   ],
+   "model_count": 2
+  },
+  {
+   "id": "openai",
+   "name": "OpenAI",
+   "name_zh": "OpenAI",
+   "region": "intl",
+   "website": "https://openai.com",
+   "pricing_pages": [
+    "https://developers.openai.com/api/docs/pricing.md",
+    "https://developers.openai.com/api/docs/pricing",
+    "https://developers.openai.com/api/docs/models/all.md"
+   ],
+   "model_count": 1
+  },
+  {
+   "id": "google",
+   "name": "Google",
+   "name_zh": "谷歌",
+   "region": "intl",
+   "website": "https://ai.google.dev",
+   "pricing_pages": [
+    "https://ai.google.dev/gemini-api/docs/pricing",
+    "https://ai.google.dev/gemini-api/docs/models"
+   ],
+   "model_count": 1
+  },
+  {
+   "id": "deepseek",
+   "name": "DeepSeek",
+   "name_zh": "深度求索",
+   "region": "cn",
+   "website": "https://www.deepseek.com",
+   "pricing_pages": [
+    "https://api-docs.deepseek.com/zh-cn/quick_start/pricing",
+    "https://api-docs.deepseek.com/quick_start/pricing"
+   ],
+   "model_count": 1
+  },
+  {
+   "id": "alibaba",
+   "name": "Alibaba Cloud",
+   "name_zh": "阿里云",
+   "region": "cn",
+   "website": "https://www.aliyun.com",
+   "pricing_pages": [
+    "https://help.aliyun.com/zh/model-studio/model-pricing",
+    "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "https://help.aliyun.com/zh/model-studio/context-cache"
+   ],
+   "model_count": 1
+  },
+  {
+   "id": "zhipu",
+   "name": "Zhipu AI",
+   "name_zh": "智谱",
+   "region": "cn",
+   "website": "https://www.zhipuai.cn",
+   "pricing_pages": [
+    "https://docs.bigmodel.cn/cn/guide/start/pricing",
+    "https://docs.z.ai/guides/overview/pricing"
+   ],
+   "model_count": 1
+  }
+ ],
+ "models": [
+  {
+   "key": "anthropic/claude-sonnet-4-5-20250929",
+   "provider": "anthropic",
+   "id": "claude-sonnet-4-5-20250929",
+   "name": "Claude Sonnet 4.5",
+   "aliases": [
+    "claude-sonnet-4-5"
+   ],
+   "status": "deprecated",
+   "context_window": 200000,
+   "max_output": 64000,
+   "capabilities": {
+    "tools": true,
+    "vision": true,
+    "reasoning": true,
+    "prompt_caching": true
+   },
+   "prices": [
+    {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 3,
+     "output": 15,
+     "cache_write": 3.75,
+     "cache_write_long": 6,
+     "cache_read": 0.3,
+     "cache_storage_per_hour": null,
+     "cache_write_ttl": "5m",
+     "cache_write_long_ttl": "1h",
+     "when": null,
+     "note": null,
+     "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+     "from": null,
+     "until": null
+    },
+    {
+     "tier": "batch",
+     "region": null,
+     "currency": "USD",
+     "input": 1.5,
+     "output": 7.5,
+     "cache_write": null,
+     "cache_write_long": null,
+     "cache_read": null,
+     "cache_storage_per_hour": null,
+     "cache_write_ttl": null,
+     "cache_write_long_ttl": null,
+     "when": null,
+     "note": null,
+     "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+     "from": null,
+     "until": null
+    }
+   ],
+   "upcoming": [],
+   "sources": {
+    "pricing": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "specs": "https://platform.claude.com/docs/en/models/sonnet-4-5/overview"
+   },
+   "verified": "2026-11-30",
+   "unverified": [],
+   "notes": "Deprecated on 2026-09-30; retirement on the Claude API on 2026-11-30 (replacement claude-sonnet-5-5)."
+  },
+  {
+   "key": "anthropic/claude-haiku-5-5",
+   "provider": "anthropic",
+   "id": "claude-haiku-5-5",
+   "name": "Claude Haiku 5.5",
+   "aliases": [],
+   "status": "active",
+   "context_window": 1000000,
+   "max_output": 128000,
+   "capabilities": {
+    "tools": true,
+    "vision": true,
+    "reasoning": true,
+    "prompt_caching": true
+   },
+   "prices": [
+    {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.1,
+     "output": 0.5,
+     "cache_write": 0.125,
+     "cache_write_long": 0.2,
+     "cache_read": 0.01,
+     "cache_storage_per_hour": null,
+     "cache_write_ttl": "5m",
+     "cache_write_long_ttl": "1h",
+     "when": {
+      "input_tokens_lte": 100000
+     },
+     "note": null,
+     "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+     "from": null,
+     "until": null
+    },
+    {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.5,
+     "output": 2.5,
+     "cache_write": 0.625,
+     "cache_write_long": 1,
+     "cache_read": 0.05,
+     "cache_storage_per_hour": null,
+     "cache_write_ttl": "5m",
+     "cache_write_long_ttl": "1h",
+     "when": {
+      "input_tokens_gt": 100000
+     },
+     "note": null,
+     "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+     "from": null,
+     "until": null
+    },
+    {
+     "tier": "batch",
+     "region": null,
+     "currency": "USD",
+     "input": 0.05,
+     "output": 0.25,
+     "cache_write": null,
+     "cache_write_long": null,
+     "cache_read": null,
+     "cache_storage_per_hour": null,
+     "cache_write_ttl": null,
+     "cache_write_long_ttl": null,
+     "when": {
+      "input_tokens_lte": 100000
+     },
+     "note": null,
+     "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+     "from": null,
+     "until": null
+    },
+    {
+     "tier": "batch",
+     "region": null,
+     "currency": "USD",
+     "input": 0.25,
+     "output": 1.25,
+     "cache_write": null,
+     "cache_write_long": null,
+     "cache_read": null,
+     "cache_storage_per_hour": null,
+     "cache_write_ttl": null,
+     "cache_write_long_ttl": null,
+     "when": {
+      "input_tokens_gt": 100000
+     },
+     "note": null,
+     "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+     "from": null,
+     "until": null
+    }
+   ],
+   "upcoming": [],
+   "sources": {
+    "pricing": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "specs": "https://platform.claude.com/docs/en/models/haiku-5-5/overview"
+   },
+   "verified": "2026-11-30",
+   "unverified": [],
+   "notes": "Priced by prompt length: a request whose prompt (including cache reads and writes) is over 100,000 tokens pays the higher prices for the whole request. Batch API allows up to 300k output tokens with the output-300k-2026-03-24 beta header. US-only inference (inference_geo \"us\") is billed at 1.1x every token price, including the long-prompt prices."
+  },
+  {
+   "key": "openai/gpt-5.5",
+   "provider": "openai",
+   "id": "gpt-5.5",
+   "name": "GPT-5.5",
+   "aliases": [
+    "gpt-5.5-2026-04-23"
+   ],
+   "status": "legacy",
+   "context_window": 1050000,
+   "max_output": 128000,
+   "capabilities": {
+    "tools": true,
+    "vision": true,
+    "reasoning": true,
+    "prompt_caching": true
+   },
+   "prices": [
+    {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 5,
+     "output": 30,
+     "cache_write": null,
+     "cache_write_long": null,
+     "cache_read": 0.5,
+     "cache_storage_per_hour": null,
+     "cache_write_ttl": null,
+     "cache_write_long_ttl": null,
+     "when": {
+      "input_tokens_lte": 272000
+     },
+     "note": null,
+     "source": "https://developers.openai.com/api/docs/pricing",
+     "from": null,
+     "until": null
+    },
+    {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 10,
+     "output": 45,
+     "cache_write": null,
+     "cache_write_long": null,
+     "cache_read": 1,
+     "cache_storage_per_hour": null,
+     "cache_write_ttl": null,
+     "cache_write_long_ttl": null,
+     "when": {
+      "input_tokens_gt": 272000
+     },
+     "note": null,
+     "source": "https://developers.openai.com/api/docs/pricing",
+     "from": null,
+     "until": null
+    },
+    {
+     "tier": "batch",
+     "region": null,
+     "currency": "USD",
+     "input": 2.5,
+     "output": 15,
+     "cache_write": null,
+     "cache_write_long": null,
+     "cache_read": 0.25,
+     "cache_storage_per_hour": null,
+     "cache_write_ttl": null,
+     "cache_write_long_ttl": null,
+     "when": {
+      "input_tokens_lte": 272000
+     },
+     "note": null,
+     "source": "https://developers.openai.com/api/docs/pricing",
+     "from": null,
+     "until": null
+    },
+    {
+     "tier": "batch",
+     "region": null,
+     "currency": "USD",
+     "input": 5,
+     "output": 22.5,
+     "cache_write": null,
+     "cache_write_long": null,
+     "cache_read": 0.5,
+     "cache_storage_per_hour": null,
+     "cache_write_ttl": null,
+     "cache_write_long_ttl": null,
+     "when": {
+      "input_tokens_gt": 272000
+     },
+     "note": null,
+     "source": "https://developers.openai.com/api/docs/pricing",
+     "from": null,
+     "until": null
+    },
+    {
+     "tier": "flex",
+     "region": null,
+     "currency": "USD",
+     "input": 2.5,
+     "output": 15,
+     "cache_write": null,
+     "cache_write_long": null,
+     "cache_read": 0.25,
+     "cache_storage_per_hour": null,
+     "cache_write_ttl": null,
+     "cache_write_long_ttl": null,
+     "when": {
+      "input_tokens_lte": 272000
+     },
+     "note": null,
+     "source": "https://developers.openai.com/api/docs/pricing",
+     "from": null,
+     "until": null
+    },
+    {
+     "tier": "flex",
+     "region": null,
+     "currency": "USD",
+     "input": 5,
+     "output": 22.5,
+     "cache_write": null,
+     "cache_write_long": null,
+     "cache_read": 0.5,
+     "cache_storage_per_hour": null,
+     "cache_write_ttl": null,
+     "cache_write_long_ttl": null,
+     "when": {
+      "input_tokens_gt": 272000
+     },
+     "note": null,
+     "source": "https://developers.openai.com/api/docs/pricing",
+     "from": null,
+     "until": null
+    },
+    {
+     "tier": "fast",
+     "region": null,
+     "currency": "USD",
+     "input": 12.5,
+     "output": 75,
+     "cache_write": null,
+     "cache_write_long": null,
+     "cache_read": 1.25,
+     "cache_storage_per_hour": null,
+     "cache_write_ttl": null,
+     "cache_write_long_ttl": null,
+     "when": {
+      "input_tokens_lte": 272000
+     },
+     "note": null,
+     "source": "https://developers.openai.com/api/docs/pricing",
+     "from": null,
+     "until": null
+    }
+   ],
+   "upcoming": [],
+   "sources": {
+    "pricing": "https://developers.openai.com/api/docs/pricing",
+    "specs": "https://developers.openai.com/api/docs/models/gpt-5.5"
+   },
+   "verified": "2026-11-30",
+   "unverified": [],
+   "notes": "Fast mode is listed for prompts up to 272K input tokens only. Regional processing (data residency) endpoints +10% for GPT-5.5. Fast mode replaced Priority processing on 2026-07-30 (requests tagged priority use Fast)."
+  },
+  {
+   "key": "google/gemini-4-carbon",
+   "provider": "google",
+   "id": "gemini-4-carbon",
+   "name": "Gemini 4 Carbon",
+   "aliases": [],
+   "status": "active",
+   "context_window": 1048576,
+   "max_output": 65536,
+   "capabilities": {
+    "tools": true,
+    "vision": true,
+    "reasoning": true,
+    "prompt_caching": true
+   },
+   "prices": [
+    {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 2,
+     "output": 10,
+     "cache_write": null,
+     "cache_write_long": null,
+     "cache_read": 0.1,
+     "cache_storage_per_hour": null,
+     "cache_write_ttl": null,
+     "cache_write_long_ttl": null,
+     "when": null,
+     "note": null,
+     "source": "https://ai.google.dev/gemini-api/docs/pricing",
+     "from": null,
+     "until": "2026-11-30"
+    },
+    {
+     "tier": "batch",
+     "region": null,
+     "currency": "USD",
+     "input": 1,
+     "output": 5,
+     "cache_write": null,
+     "cache_write_long": null,
+     "cache_read": 0.05,
+     "cache_storage_per_hour": null,
+     "cache_write_ttl": null,
+     "cache_write_long_ttl": null,
+     "when": null,
+     "note": null,
+     "source": "https://ai.google.dev/gemini-api/docs/pricing",
+     "from": null,
+     "until": "2026-11-30"
+    },
+    {
+     "tier": "flex",
+     "region": null,
+     "currency": "USD",
+     "input": 1,
+     "output": 5,
+     "cache_write": null,
+     "cache_write_long": null,
+     "cache_read": 0.05,
+     "cache_storage_per_hour": null,
+     "cache_write_ttl": null,
+     "cache_write_long_ttl": null,
+     "when": null,
+     "note": null,
+     "source": "https://ai.google.dev/gemini-api/docs/pricing",
+     "from": null,
+     "until": "2026-11-30"
+    },
+    {
+     "tier": "priority",
+     "region": null,
+     "currency": "USD",
+     "input": 3.6,
+     "output": 18,
+     "cache_write": null,
+     "cache_write_long": null,
+     "cache_read": 0.18,
+     "cache_storage_per_hour": null,
+     "cache_write_ttl": null,
+     "cache_write_long_ttl": null,
+     "when": null,
+     "note": null,
+     "source": "https://ai.google.dev/gemini-api/docs/pricing",
+     "from": null,
+     "until": "2026-11-30"
+    }
+   ],
+   "upcoming": [
+    {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 4,
+     "output": 20,
+     "cache_write": null,
+     "cache_write_long": null,
+     "cache_read": 0.2,
+     "cache_storage_per_hour": null,
+     "cache_write_ttl": null,
+     "cache_write_long_ttl": null,
+     "when": null,
+     "note": null,
+     "source": "https://ai.google.dev/gemini-api/docs/pricing",
+     "from": "2026-12-01",
+     "until": null
+    },
+    {
+     "tier": "batch",
+     "region": null,
+     "currency": "USD",
+     "input": 2,
+     "output": 10,
+     "cache_write": null,
+     "cache_write_long": null,
+     "cache_read": 0.1,
+     "cache_storage_per_hour": null,
+     "cache_write_ttl": null,
+     "cache_write_long_ttl": null,
+     "when": null,
+     "note": null,
+     "source": "https://ai.google.dev/gemini-api/docs/pricing",
+     "from": "2026-12-01",
+     "until": null
+    },
+    {
+     "tier": "flex",
+     "region": null,
+     "currency": "USD",
+     "input": 2,
+     "output": 10,
+     "cache_write": null,
+     "cache_write_long": null,
+     "cache_read": 0.1,
+     "cache_storage_per_hour": null,
+     "cache_write_ttl": null,
+     "cache_write_long_ttl": null,
+     "when": null,
+     "note": null,
+     "source": "https://ai.google.dev/gemini-api/docs/pricing",
+     "from": "2026-12-01",
+     "until": null
+    },
+    {
+     "tier": "priority",
+     "region": null,
+     "currency": "USD",
+     "input": 7.2,
+     "output": 36,
+     "cache_write": null,
+     "cache_write_long": null,
+     "cache_read": 0.36,
+     "cache_storage_per_hour": null,
+     "cache_write_ttl": null,
+     "cache_write_long_ttl": null,
+     "when": null,
+     "note": null,
+     "source": "https://ai.google.dev/gemini-api/docs/pricing",
+     "from": "2026-12-01",
+     "until": null
+    }
+   ],
+   "sources": {
+    "pricing": "https://ai.google.dev/gemini-api/docs/pricing",
+    "specs": "https://ai.google.dev/gemini-api/docs/models/gemini-4-carbon"
+   },
+   "verified": "2026-11-30",
+   "unverified": [],
+   "notes": "Not available on the Free tier. Output price includes thinking tokens. Implicit caching only (no explicit caching, so no storage price). Context window is a unified input+output limit; max output is 65,536 by default and up to 1,048,576 with long decode."
+  },
+  {
+   "key": "deepseek/deepseek-flash",
+   "provider": "deepseek",
+   "id": "deepseek-flash",
+   "name": "DeepSeek V4.1 Flash",
+   "aliases": [
+    "deepseek-v4-flash",
+    "deepseek-v4-flash-vision-exp"
+   ],
+   "status": "active",
+   "context_window": 1000000,
+   "max_output": 384000,
+   "capabilities": {
+    "tools": true,
+    "vision": true,
+    "reasoning": true,
+    "prompt_caching": true
+   },
+   "prices": [
+    {
+     "tier": "standard",
+     "region": null,
+     "currency": "CNY",
+     "input": 2,
+     "output": 8,
+     "cache_write": null,
+     "cache_write_long": null,
+     "cache_read": 0.04,
+     "cache_storage_per_hour": null,
+     "cache_write_ttl": null,
+     "cache_write_long_ttl": null,
+     "when": {
+      "time": "peak: Mon-Fri 09:00-12:00 and 14:00-18:00 UTC+8, excluding Chinese public holidays"
+     },
+     "note": null,
+     "source": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing",
+     "from": null,
+     "until": null
+    },
+    {
+     "tier": "standard",
+     "region": null,
+     "currency": "CNY",
+     "input": 1,
+     "output": 4,
+     "cache_write": null,
+     "cache_write_long": null,
+     "cache_read": 0.02,
+     "cache_storage_per_hour": null,
+     "cache_write_ttl": null,
+     "cache_write_long_ttl": null,
+     "when": {
+      "time": "off-peak: all other hours, weekends and Chinese public holidays"
+     },
+     "note": null,
+     "source": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing",
+     "from": null,
+     "until": null
+    },
+    {
+     "tier": "standard",
+     "region": "intl",
+     "currency": "USD",
+     "input": 0.3,
+     "output": 1.2,
+     "cache_write": null,
+     "cache_write_long": null,
+     "cache_read": 0.006,
+     "cache_storage_per_hour": null,
+     "cache_write_ttl": null,
+     "cache_write_long_ttl": null,
+     "when": {
+      "time": "peak: Mon-Fri 01:00-04:00 and 06:00-10:00 UTC, excluding Chinese public holidays"
+     },
+     "note": null,
+     "source": "https://api-docs.deepseek.com/quick_start/pricing",
+     "from": null,
+     "until": null
+    },
+    {
+     "tier": "standard",
+     "region": "intl",
+     "currency": "USD",
+     "input": 0.15,
+     "output": 0.6,
+     "cache_write": null,
+     "cache_write_long": null,
+     "cache_read": 0.003,
+     "cache_storage_per_hour": null,
+     "cache_write_ttl": null,
+     "cache_write_long_ttl": null,
+     "when": {
+      "time": "off-peak: all other hours, weekends and Chinese public holidays"
+     },
+     "note": null,
+     "source": "https://api-docs.deepseek.com/quick_start/pricing",
+     "from": null,
+     "until": null
+    }
+   ],
+   "upcoming": [],
+   "sources": {
+    "pricing": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing",
+    "specs": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing"
+   },
+   "verified": "2026-11-30",
+   "unverified": [],
+   "notes": "Served by DeepSeek-V4.1-Flash-1017. Thinking (default) and non-thinking modes, same price. The old names deepseek-v4-flash and deepseek-v4-flash-vision-exp are routed to this model and billed at the Flash price. Off-peak price is half the peak price. Page lists context as 1M and max output as 384K."
+  },
+  {
+   "key": "alibaba/qwen-plus",
+   "provider": "alibaba",
+   "id": "qwen-plus",
+   "name": "Qwen-Plus",
+   "aliases": [
+    "qwen-plus-latest",
+    "qwen-plus-2025-12-01"
+   ],
+   "status": "legacy",
+   "context_window": 1000000,
+   "max_output": null,
+   "capabilities": {
+    "tools": true,
+    "vision": null,
+    "reasoning": true,
+    "prompt_caching": true
+   },
+   "prices": [
+    {
+     "tier": "standard",
+     "region": null,
+     "currency": "CNY",
+     "input": 0.8,
+     "output": 2,
+     "cache_write": 1,
+     "cache_write_long": null,
+     "cache_read": 0.08,
+     "cache_storage_per_hour": null,
+     "cache_write_ttl": "5m",
+     "cache_write_long_ttl": null,
+     "when": {
+      "input_tokens_lte": 128000,
+      "mode": "non-thinking"
+     },
+     "note": null,
+     "source": "https://help.aliyun.com/zh/model-studio/model-pricing",
+     "from": null,
+     "until": null
+    },
+    {
+     "tier": "standard",
+     "region": null,
+     "currency": "CNY",
+     "input": 0.8,
+     "output": 8,
+     "cache_write": 1,
+     "cache_write_long": null,
+     "cache_read": 0.08,
+     "cache_storage_per_hour": null,
+     "cache_write_ttl": "5m",
+     "cache_write_long_ttl": null,
+     "when": {
+      "input_tokens_lte": 128000,
+      "mode": "thinking"
+     },
+     "note": null,
+     "source": "https://help.aliyun.com/zh/model-studio/model-pricing",
+     "from": null,
+     "until": null
+    },
+    {
+     "tier": "standard",
+     "region": null,
+     "currency": "CNY",
+     "input": 2.4,
+     "output": 20,
+     "cache_write": 3,
+     "cache_write_long": null,
+     "cache_read": 0.24,
+     "cache_storage_per_hour": null,
+     "cache_write_ttl": "5m",
+     "cache_write_long_ttl": null,
+     "when": {
+      "input_tokens_gt": 128000,
+      "input_tokens_lte": 256000,
+      "mode": "non-thinking"
+     },
+     "note": null,
+     "source": "https://help.aliyun.com/zh/model-studio/model-pricing",
+     "from": null,
+     "until": null
+    },
+    {
+     "tier": "standard",
+     "region": null,
+     "currency": "CNY",
+     "input": 2.4,
+     "output": 24,
+     "cache_write": 3,
+     "cache_write_long": null,
+     "cache_read": 0.24,
+     "cache_storage_per_hour": null,
+     "cache_write_ttl": "5m",
+     "cache_write_long_ttl": null,
+     "when": {
+      "input_tokens_gt": 128000,
+      "input_tokens_lte": 256000,
+      "mode": "thinking"
+     },
+     "note": null,
+     "source": "https://help.aliyun.com/zh/model-studio/model-pricing",
+     "from": null,
+     "until": null
+    },
+    {
+     "tier": "standard",
+     "region": null,
+     "currency": "CNY",
+     "input": 4.8,
+     "output": 48,
+     "cache_write": 6,
+     "cache_write_long": null,
+     "cache_read": 0.48,
+     "cache_storage_per_hour": null,
+     "cache_write_ttl": "5m",
+     "cache_write_long_ttl": null,
+     "when": {
+      "input_tokens_gt": 256000,
+      "input_tokens_lte": 1000000,
+      "mode": "non-thinking"
+     },
+     "note": null,
+     "source": "https://help.aliyun.com/zh/model-studio/model-pricing",
+     "from": null,
+     "until": null
+    },
+    {
+     "tier": "standard",
+     "region": null,
+     "currency": "CNY",
+     "input": 4.8,
+     "output": 64,
+     "cache_write": 6,
+     "cache_write_long": null,
+     "cache_read": 0.48,
+     "cache_storage_per_hour": null,
+     "cache_write_ttl": "5m",
+     "cache_write_long_ttl": null,
+     "when": {
+      "input_tokens_gt": 256000,
+      "input_tokens_lte": 1000000,
+      "mode": "thinking"
+     },
+     "note": null,
+     "source": "https://help.aliyun.com/zh/model-studio/model-pricing",
+     "from": null,
+     "until": null
+    },
+    {
+     "tier": "batch",
+     "region": null,
+     "currency": "CNY",
+     "input": 0.4,
+     "output": 1,
+     "cache_write": null,
+     "cache_write_long": null,
+     "cache_read": null,
+     "cache_storage_per_hour": null,
+     "cache_write_ttl": null,
+     "cache_write_long_ttl": null,
+     "when": {
+      "input_tokens_lte": 128000,
+      "mode": "non-thinking"
+     },
+     "note": "Batch File API: 50% of the real-time price (batch-interfaces page).",
+     "source": "https://help.aliyun.com/zh/model-studio/batch-interfaces-compatible-with-openai",
+     "from": null,
+     "until": null
+    },
+    {
+     "tier": "batch",
+     "region": null,
+     "currency": "CNY",
+     "input": 0.4,
+     "output": 4,
+     "cache_write": null,
+     "cache_write_long": null,
+     "cache_read": null,
+     "cache_storage_per_hour": null,
+     "cache_write_ttl": null,
+     "cache_write_long_ttl": null,
+     "when": {
+      "input_tokens_lte": 128000,
+      "mode": "thinking"
+     },
+     "note": "Batch File API: 50% of the real-time price (batch-interfaces page).",
+     "source": "https://help.aliyun.com/zh/model-studio/batch-interfaces-compatible-with-openai",
+     "from": null,
+     "until": null
+    },
+    {
+     "tier": "batch",
+     "region": null,
+     "currency": "CNY",
+     "input": 1.2,
+     "output": 10,
+     "cache_write": null,
+     "cache_write_long": null,
+     "cache_read": null,
+     "cache_storage_per_hour": null,
+     "cache_write_ttl": null,
+     "cache_write_long_ttl": null,
+     "when": {
+      "input_tokens_gt": 128000,
+      "input_tokens_lte": 256000,
+      "mode": "non-thinking"
+     },
+     "note": "Batch File API: 50% of the real-time price (batch-interfaces page).",
+     "source": "https://help.aliyun.com/zh/model-studio/batch-interfaces-compatible-with-openai",
+     "from": null,
+     "until": null
+    },
+    {
+     "tier": "batch",
+     "region": null,
+     "currency": "CNY",
+     "input": 1.2,
+     "output": 12,
+     "cache_write": null,
+     "cache_write_long": null,
+     "cache_read": null,
+     "cache_storage_per_hour": null,
+     "cache_write_ttl": null,
+     "cache_write_long_ttl": null,
+     "when": {
+      "input_tokens_gt": 128000,
+      "input_tokens_lte": 256000,
+      "mode": "thinking"
+     },
+     "note": "Batch File API: 50% of the real-time price (batch-interfaces page).",
+     "source": "https://help.aliyun.com/zh/model-studio/batch-interfaces-compatible-with-openai",
+     "from": null,
+     "until": null
+    },
+    {
+     "tier": "batch",
+     "region": null,
+     "currency": "CNY",
+     "input": 2.4,
+     "output": 24,
+     "cache_write": null,
+     "cache_write_long": null,
+     "cache_read": null,
+     "cache_storage_per_hour": null,
+     "cache_write_ttl": null,
+     "cache_write_long_ttl": null,
+     "when": {
+      "input_tokens_gt": 256000,
+      "input_tokens_lte": 1000000,
+      "mode": "non-thinking"
+     },
+     "note": "Batch File API: 50% of the real-time price (batch-interfaces page).",
+     "source": "https://help.aliyun.com/zh/model-studio/batch-interfaces-compatible-with-openai",
+     "from": null,
+     "until": null
+    },
+    {
+     "tier": "batch",
+     "region": null,
+     "currency": "CNY",
+     "input": 2.4,
+     "output": 32,
+     "cache_write": null,
+     "cache_write_long": null,
+     "cache_read": null,
+     "cache_storage_per_hour": null,
+     "cache_write_ttl": null,
+     "cache_write_long_ttl": null,
+     "when": {
+      "input_tokens_gt": 256000,
+      "input_tokens_lte": 1000000,
+      "mode": "thinking"
+     },
+     "note": "Batch File API: 50% of the real-time price (batch-interfaces page).",
+     "source": "https://help.aliyun.com/zh/model-studio/batch-interfaces-compatible-with-openai",
+     "from": null,
+     "until": null
+    },
+    {
+     "tier": "standard",
+     "region": "intl",
+     "currency": "USD",
+     "input": 0.4,
+     "output": 1.2,
+     "cache_write": 0.5,
+     "cache_write_long": null,
+     "cache_read": 0.04,
+     "cache_storage_per_hour": null,
+     "cache_write_ttl": "5m",
+     "cache_write_long_ttl": null,
+     "when": {
+      "input_tokens_lte": 256000,
+      "mode": "non-thinking"
+     },
+     "note": "Singapore region (International deployment scope), USD.",
+     "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+     "from": null,
+     "until": null
+    },
+    {
+     "tier": "standard",
+     "region": "intl",
+     "currency": "USD",
+     "input": 0.4,
+     "output": 4,
+     "cache_write": 0.5,
+     "cache_write_long": null,
+     "cache_read": 0.04,
+     "cache_storage_per_hour": null,
+     "cache_write_ttl": "5m",
+     "cache_write_long_ttl": null,
+     "when": {
+      "input_tokens_lte": 256000,
+      "mode": "thinking"
+     },
+     "note": "Singapore region (International deployment scope), USD.",
+     "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+     "from": null,
+     "until": null
+    },
+    {
+     "tier": "standard",
+     "region": "intl",
+     "currency": "USD",
+     "input": 1.2,
+     "output": 3.6,
+     "cache_write": 1.5,
+     "cache_write_long": null,
+     "cache_read": 0.12,
+     "cache_storage_per_hour": null,
+     "cache_write_ttl": "5m",
+     "cache_write_long_ttl": null,
+     "when": {
+      "input_tokens_gt": 256000,
+      "input_tokens_lte": 1000000,
+      "mode": "non-thinking"
+     },
+     "note": "Singapore region (International deployment scope), USD.",
+     "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+     "from": null,
+     "until": null
+    },
+    {
+     "tier": "standard",
+     "region": "intl",
+     "currency": "USD",
+     "input": 1.2,
+     "output": 12,
+     "cache_write": 1.5,
+     "cache_write_long": null,
+     "cache_read": 0.12,
+     "cache_storage_per_hour": null,
+     "cache_write_ttl": "5m",
+     "cache_write_long_ttl": null,
+     "when": {
+      "input_tokens_gt": 256000,
+      "input_tokens_lte": 1000000,
+      "mode": "thinking"
+     },
+     "note": "Singapore region (International deployment scope), USD.",
+     "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+     "from": null,
+     "until": null
+    }
+   ],
+   "upcoming": [],
+   "sources": {
+    "pricing": "https://help.aliyun.com/zh/model-studio/model-pricing",
+    "specs": "https://help.aliyun.com/zh/model-studio/text-generation-model"
+   },
+   "verified": "2026-11-30",
+   "unverified": [
+    "max_output",
+    "vision"
+   ],
+   "notes": "Currently equals qwen-plus-2025-12-01. Output price differs between non-thinking and thinking mode. Cache prices derived from the context-cache page: explicit cache creation 125% and hit 10% of the input price (5-minute lifetime); implicit cache hit 20%."
+  },
+  {
+   "key": "zhipu/glm-4.7",
+   "provider": "zhipu",
+   "id": "glm-4.7",
+   "name": "GLM-4.7",
+   "aliases": [],
+   "status": "active",
+   "context_window": 200000,
+   "max_output": 128000,
+   "capabilities": {
+    "tools": true,
+    "vision": false,
+    "reasoning": true,
+    "prompt_caching": true
+   },
+   "prices": [
+    {
+     "tier": "standard",
+     "region": null,
+     "currency": "CNY",
+     "input": 2,
+     "output": 8,
+     "cache_write": null,
+     "cache_write_long": null,
+     "cache_read": 0.4,
+     "cache_storage_per_hour": 0,
+     "cache_write_ttl": null,
+     "cache_write_long_ttl": null,
+     "when": {
+      "input_tokens_lte": 32000,
+      "output_tokens_lte": 200
+     },
+     "note": "Input [0, 32K) and output [0, 0.2K). Cache storage limited-time free.",
+     "source": "https://docs.bigmodel.cn/cn/guide/start/pricing",
+     "from": null,
+     "until": null
+    },
+    {
+     "tier": "standard",
+     "region": null,
+     "currency": "CNY",
+     "input": 3,
+     "output": 14,
+     "cache_write": null,
+     "cache_write_long": null,
+     "cache_read": 0.6,
+     "cache_storage_per_hour": 0,
+     "cache_write_ttl": null,
+     "cache_write_long_ttl": null,
+     "when": {
+      "input_tokens_lte": 32000,
+      "output_tokens_gt": 200
+     },
+     "note": "Input [0, 32K) and output ≥0.2K. Cache storage limited-time free.",
+     "source": "https://docs.bigmodel.cn/cn/guide/start/pricing",
+     "from": null,
+     "until": null
+    },
+    {
+     "tier": "standard",
+     "region": null,
+     "currency": "CNY",
+     "input": 4,
+     "output": 16,
+     "cache_write": null,
+     "cache_write_long": null,
+     "cache_read": 0.8,
+     "cache_storage_per_hour": 0,
+     "cache_write_ttl": null,
+     "cache_write_long_ttl": null,
+     "when": {
+      "input_tokens_gt": 32000,
+      "input_tokens_lte": 200000
+     },
+     "note": "Input [32K, 200K). Cache storage limited-time free.",
+     "source": "https://docs.bigmodel.cn/cn/guide/start/pricing",
+     "from": null,
+     "until": null
+    },
+    {
+     "tier": "standard",
+     "region": "intl",
+     "currency": "USD",
+     "input": 0.6,
+     "output": 2.2,
+     "cache_write": null,
+     "cache_write_long": null,
+     "cache_read": 0.11,
+     "cache_storage_per_hour": 0,
+     "cache_write_ttl": null,
+     "cache_write_long_ttl": null,
+     "when": null,
+     "note": "International price is not banded. Cache storage limited-time free.",
+     "source": "https://docs.z.ai/guides/overview/pricing",
+     "from": null,
+     "until": null
+    }
+   ],
+   "upcoming": [],
+   "sources": {
+    "pricing": "https://docs.bigmodel.cn/cn/guide/start/pricing",
+    "specs": "https://docs.bigmodel.cn/cn/guide/models/text/glm-4.7"
+   },
+   "verified": "2026-11-30",
+   "unverified": [],
+   "notes": "China price list shows it under \"更多文本模型\"; the international page lists it in its main text-model table."
+  }
+ ]
+}

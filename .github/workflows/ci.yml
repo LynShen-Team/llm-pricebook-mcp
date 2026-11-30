@@ -1,0 +1,64 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    # Daily: catch changes in the live dataset that would break the server.
+    - cron: "40 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        node: [20, 22, 24]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: ${{ matrix.node }}
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build
+
+  smoke:
+    name: smoke (live models.json)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - name: Call every tool against the live dataset
+        run: npm run smoke
+      - name: Check the snapshot still parses and is recent
+        run: |
+          node -e '
+            const d = require("./data/snapshot.json");
+            const days = (Date.now() - Date.parse(d.generated_at)) / 864e5;
+            console.log(`snapshot: ${d.models.length} models, ${days.toFixed(1)} days old`);
+            if (d.version !== 1 || !d.models.length) process.exit(1);
+            if (days > 60) console.log("::warning::bundled snapshot is older than 60 days; run npm run update-snapshot");
+          '
+      - name: Install the packed tarball and start it
+        run: |
+          npm pack --silent
+          tar -tzf llm-pricebook-mcp-*.tgz | sort
+          mkdir -p /tmp/try && cd /tmp/try && npm init -y >/dev/null
+          npm install --silent "$GITHUB_WORKSPACE"/llm-pricebook-mcp-*.tgz
+          npx llm-pricebook-mcp --version
+          npx llm-pricebook-mcp --help

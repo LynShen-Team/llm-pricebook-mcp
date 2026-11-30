@@ -1,0 +1,59 @@
+{
+  "name": "llm-pricebook-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for official LLM API prices: look up, filter, compare and estimate costs across OpenAI, Anthropic, Google, DeepSeek, Qwen and more.",
+  "mcpName": "io.github.LynShen-Team/llm-pricebook-mcp",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "llm-pricebook-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "data"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LynShen-Team/llm-pricebook-mcp.git"
+  },
+  "homepage": "https://github.com/LynShen-Team/llm-pricebook-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/LynShen-Team/llm-pricebook-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "llm",
+    "pricing",
+    "api-pricing",
+    "token-cost",
+    "openai",
+    "anthropic",
+    "claude",
+    "gemini",
+    "deepseek",
+    "qwen",
+    "cost-estimate"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node scripts/chmod-bin.mjs",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run",
+    "smoke": "node scripts/smoke.mjs",
+    "update-snapshot": "node scripts/update-snapshot.mjs",
+    "prepack": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.2",
+    "typescript": "6.0.3",
+    "vitest": "5.0.5"
+  }
+}
