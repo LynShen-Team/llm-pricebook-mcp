@@ -5,7 +5,7 @@ import { fileURLToPath } from "node:url";
 import { normalizeDataset } from "./normalize.js";
 import type { Dataset, LoadedData, Origin } from "./types.js";
 
-export const DEFAULT_URL = "https://lynshen-team.github.io/llm-pricebook/v1/models.json";
+export const DEFAULT_URL = "https://lynshen-team.github.io/ai-almanac/prices/v1/models.json";
 export const DEFAULT_TTL_SECONDS = 3600;
 const RETRY_AFTER_FAILURE_MS = 5 * 60 * 1000;
 const FETCH_TIMEOUT_MS = 10_000;

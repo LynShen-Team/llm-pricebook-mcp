@@ -2,7 +2,7 @@
 // package small; the server converts currencies itself from `fx`.
 import { writeFile } from "node:fs/promises";
 
-const url = process.env.LLM_PRICEBOOK_URL || "https://lynshen-team.github.io/llm-pricebook/v1/models.json";
+const url = process.env.LLM_PRICEBOOK_URL || "https://lynshen-team.github.io/ai-almanac/prices/v1/models.json";
 const res = await fetch(url, { headers: { "user-agent": "llm-pricebook-mcp" } });
 if (!res.ok) throw new Error(`${url}: HTTP ${res.status}`);
 const data = await res.json();

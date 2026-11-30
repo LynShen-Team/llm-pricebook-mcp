@@ -2,7 +2,7 @@
   "manifest_version": "0.3",
   "name": "llm-pricebook-mcp",
   "display_name": "LLM Pricebook",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Official LLM API prices: look up, filter, compare models and estimate token costs.",
   "long_description": "Look up the official API price of 200+ models from Anthropic, OpenAI, Google, xAI, Mistral AI, DeepSeek, Alibaba Cloud, Volcengine, Zhipu AI, Moonshot AI, MiniMax and StepFun. Filter by capability and price, compare models, and estimate the cost of a workload with long-context bands, cache pricing and batch tiers. Every answer names the official source page and the date it was verified. No API key needed.",
   "author": { "name": "LynShen-Team", "url": "https://github.com/LynShen-Team" },

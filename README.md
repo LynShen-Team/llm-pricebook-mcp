@@ -2,7 +2,7 @@
 
 An MCP server that lets AI assistants look up, filter, compare and estimate the cost of official LLM API prices, with the source page and verification date on every answer.
 
-It covers 200+ models from Anthropic, OpenAI, Google, xAI, Mistral AI, DeepSeek, Alibaba Cloud (Qwen), Volcengine (Doubao), Zhipu AI (GLM), Moonshot AI (Kimi), MiniMax and StepFun, read from the open [LLM API Prices](https://github.com/LynShen-Team/llm-pricebook) dataset. It runs locally over stdio, needs no API key and only reads public data.
+It covers 200+ models from Anthropic, OpenAI, Google, xAI, Mistral AI, DeepSeek, Alibaba Cloud (Qwen), Volcengine (Doubao), Zhipu AI (GLM), Moonshot AI (Kimi), MiniMax and StepFun, read from the open [LLM API Prices](https://github.com/LynShen-Team/ai-almanac/tree/main/prices) dataset. It runs locally over stdio, needs no API key and only reads public data.
 
 ## Install and configure
 
@@ -108,7 +108,7 @@ The numbers above are illustrative; the assistant always answers from the curren
 
 ## Data source and conventions
 
-- **Source.** Prices come from the [LLM API Prices](https://github.com/LynShen-Team/llm-pricebook) dataset, which records each provider's official API price page and is rebuilt daily. The server reads `https://lynshen-team.github.io/llm-pricebook/v1/models.json`.
+- **Source.** Prices come from the [LLM API Prices](https://github.com/LynShen-Team/ai-almanac/tree/main/prices) dataset, which records each provider's official API price page and is rebuilt daily. The server reads `https://lynshen-team.github.io/ai-almanac/prices/v1/models.json`.
 - **Freshness.** The file is fetched on first use and reused for an hour (kept on disk between runs). If the network is unavailable, the server uses its last downloaded copy, and failing that the snapshot bundled in the package. Answers then say so and give the data date.
 - **Versions.** The server reads the dataset's `version` field and only interprets versions it understands. The `v1` URL is kept stable; additive changes are picked up automatically, and if an unknown version appears the server falls back to its cached copy or snapshot and asks you to update the package.
 - **Main price.** `prices[0]` of a model is its main price: standard tier, default region, lowest context band. `find_models` and `compare_models` use it; `get_model_price` shows every row.
@@ -129,7 +129,7 @@ The dataset is rebuilt every day and each model shows the date its price was las
 Yes. Start it with `--offline` (or `LLM_PRICEBOOK_OFFLINE=1`) to use the bundled snapshot, or point `LLM_PRICEBOOK_URL` at an internal mirror. If you need an HTTP proxy, Node.js 24 and later honour `HTTPS_PROXY` when `NODE_USE_ENV_PROXY=1` is set.
 
 **A model is missing or a price is wrong.**
-Please open an issue or pull request on the [dataset repository](https://github.com/LynShen-Team/llm-pricebook) with a link to the official pricing page. This server picks up the fix within an hour of the dataset being rebuilt.
+Please open an issue or pull request on the [dataset repository](https://github.com/LynShen-Team/ai-almanac/tree/main/prices) with a link to the official pricing page. This server picks up the fix within an hour of the dataset being rebuilt.
 
 **My client says the model name is ambiguous or unknown.**
 Pass `provider` as well, or use the full `provider/id` key. Unknown names return the closest suggestions.

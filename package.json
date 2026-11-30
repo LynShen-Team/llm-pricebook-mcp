@@ -1,6 +1,6 @@
 {
   "name": "llm-pricebook-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "MCP server for official LLM API prices: look up, filter, compare and estimate costs across OpenAI, Anthropic, Google, DeepSeek, Qwen and more.",
   "mcpName": "io.github.LynShen-Team/llm-pricebook-mcp",
   "license": "MIT",
