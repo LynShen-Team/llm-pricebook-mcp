@@ -108,7 +108,7 @@ The numbers above are illustrative; the assistant always answers from the curren
 
 ## Data source and conventions
 
-- **Source.** Prices come from the [LLM API Prices](https://github.com/LynShen-Team/ai-almanac/tree/main/prices) dataset, which records each provider's official API price page and is rebuilt daily. The server reads `https://lynshen-team.github.io/ai-almanac/prices/v1/models.json`.
+- **Source.** Prices come from the [LLM API Prices](https://github.com/LynShen-Team/ai-almanac/tree/main/prices) dataset, which records each provider's official API price page and is rebuilt daily. The server reads `https://loop.firmiana.si/prices/v1/models.json`.
 - **Freshness.** The file is fetched on first use and reused for an hour (kept on disk between runs). If the network is unavailable, the server uses its last downloaded copy, and failing that the snapshot bundled in the package. Answers then say so and give the data date.
 - **Versions.** The server reads the dataset's `version` field and only interprets versions it understands. The `v1` URL is kept stable; additive changes are picked up automatically, and if an unknown version appears the server falls back to its cached copy or snapshot and asks you to update the package.
 - **Main price.** `prices[0]` of a model is its main price: standard tier, default region, lowest context band. `find_models` and `compare_models` use it; `get_model_price` shows every row.
